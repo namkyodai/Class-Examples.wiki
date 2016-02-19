@@ -22,3 +22,11 @@ Month 6   -$8700<br>
 Month 7   +$12450<br>
 Month 8   +$223430<br>
 [R Code](https://github.com/namkyodai/Class-Examples/blob/master/example002.R)
+
+## Example 003:  
+A company is considering 3 methods of acquiring company pickups for use by field engineer. The alternatives are
+* A: Buy the pickups for $7'200 each and sell after 4 years for an estimated $1'200
+* B: Lease the pickups for 4 years for $2'250 per year paid in advance at the beginning of each year. The contractor pays all operating and maintenance costs on the pickups and the leasing company retains ownership
+* C: Buy the pickups on special time payments with $750 down now and $2'700 per year at the end of each year for 3 years. Assume the pickups will be sold after 4 years for $1'200.
+[R Code](https://github.com/namkyodai/Class-Examples/blob/master/example003.R)
+
