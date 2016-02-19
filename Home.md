@@ -8,6 +8,7 @@ Prepared by Nam LETHANH [https://sites.google.com/site/namkyodai/]
 ## Example 001: 
 A piece of construction equipment costs $45'000 to purchase. Fuel, oil, grease, and minor maintenance are estimated to cost $12.34 for each hour that the equipment is used. The tired cost $3'200 to replace (estimated to occur every 2'800 hours of use), and major repairs of $6'000 are expected after 4'200 hours of use. The piece of equipment is expected to last for 8'400 hours, after which it will have an estimated salvage value of 10% of the purchase price. How much should the owner of the equipment charge, per hour of use, if he expects to use the piece of equipment about 1'400 hours per years? Assume an annual interest rate of 15%.
 
+[R Code](https://github.com/namkyodai/Class-Examples/blob/master/example001.R)
 
 ## Example 002: 
 A contractor calculates that she will have the following cash flow overdrafts on a construction project. These overdrafts are due to the delays in receiving progress payments from the owner and because retainage is being held by the owner until completion of the project. If the contractor's cost of money is 2% per month, how much total interest will have to pay as a result of these cash flow overdrafts?
@@ -20,3 +21,4 @@ Month 5   -$22800<br>
 Month 6   -$8700<br>
 Month 7   +$12450<br>
 Month 8   +$223430<br>
+[R Code](https://github.com/namkyodai/Class-Examples/blob/master/example002.R)
