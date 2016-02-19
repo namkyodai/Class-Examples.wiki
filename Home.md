@@ -1,4 +1,4 @@
-Welcome to the Class-Examples wiki!
+**Welcome to the Class-Examples wiki!**
 
 Prepared by Nam LETHANH [https://sites.google.com/site/namkyodai/]
 
@@ -12,12 +12,11 @@ A piece of construction equipment costs $45'000 to purchase. Fuel, oil, grease, 
 ## Example 002: 
 A contractor calculates that she will have the following cash flow overdrafts on a construction project. These overdrafts are due to the delays in receiving progress payments from the owner and because retainage is being held by the owner until completion of the project. If the contractor's cost of money is 2% per month, how much total interest will have to pay as a result of these cash flow overdrafts?
 
-Month 1   -$45'200
-Month 2   -$56280
-Month 3   -$67300
-Month 4   -$35600
-Month 5   -$22800
-Month 6   -$8700
-Month 7   +$12450
-Month 8   +$223430
-
+Month 1   -$45'200<br>
+Month 2   -$56280<br>
+Month 3   -$67300<br>
+Month 4   -$35600<br>
+Month 5   -$22800<br>
+Month 6   -$8700<br>
+Month 7   +$12450<br>
+Month 8   +$223430<br>
