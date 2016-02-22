@@ -31,3 +31,7 @@ A company is considering 3 methods of acquiring company pickups for use by field
 
 [R Code](https://github.com/namkyodai/Class-Examples/blob/master/example003.R)
 
+## Example 004:  
+A piece of equipment is available for purchase for $12'000 has an estimated useful life of 5 years, and has an estimated salvage value of $2'000. Determine the depreciation and book value for each of the 5 years using: (1) Straight line method; (2) Sum-of-the-years (SOY) method of depreciation accounting; (3) Declining balance method.
+
+[R Code](https://github.com/namkyodai/Class-Examples/blob/master/example004.R)
